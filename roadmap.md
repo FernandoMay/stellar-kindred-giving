@@ -2,9 +2,9 @@
 - [x] Add donation collection profile; real payment readback verified, NFT reads/signing prepared but deployed flow awaits contract.
 - [x] Deliver donation NFT source with 10 passing native tests and compilation/deployment instructions; WASM and real wallet flow not verified.
 - [x] Remove sample creators, promotions, hackathons and fictional funding totals; show unregistered state.
-- [ ] Verify supplied deployments and connect donor-owned NFT reads and signing.
-- [ ] Connect verified escrow campaign 0 with wallet-authorized deposits and role actions.
-- [ ] Verify public NFT/campaign readback and document ownership corrections and signing limitations.
+- [x] Verify supplied deployments and connect donor-owned NFT reads (wallet signing untested).
+- [x] Connect verified escrow campaign 0 with wallet-authorized actions (signing untested).
+- [x] Verify public NFT/campaign readback and document ownership correction.
 - [x] Audit and document existing implementation.
 - [x] Harden Testnet wallet and direct-payment verification; add regression tests (real wallet signing still unverified).
 - [x] Add persistent ledger-verified transaction history (verified readback and duplicate reconciliation using an existing public payment).
