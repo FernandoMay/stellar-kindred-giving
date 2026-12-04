@@ -35,15 +35,13 @@ function Index() {
       {creators.length === 0 && <p className="border-y border-border py-8 text-muted-foreground">Todavía no hay creadores registrados con información real.</p>}
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {creators.map((c) => {
-          const pct = Math.round((c.goal.raised / c.goal.target) * 100);
           return (
             <Link key={c.id} to="/creadores/$id" params={{ id: c.id }} className="group rounded-xl border border-border bg-card p-5 transition hover:border-primary">
-              <div className="text-4xl">{c.emoji}</div><p className="mt-2 text-xs font-semibold text-accent">DEMO</p>
+              <div className="text-4xl">{c.emoji}</div>
               <h3 className="mt-3 font-display text-lg font-semibold group-hover:text-primary">{c.name}</h3>
               <p className="text-xs text-accent">{c.category}</p>
               <p className="mt-2 line-clamp-2 text-sm text-muted-foreground">{c.bio}</p>
-              <div className="mt-4 h-1.5 rounded bg-muted"><div className="h-full rounded bg-primary" style={{ width: `${pct}%` }} /></div>
-              <p className="mt-1 text-xs text-muted-foreground">{pct}% ilustrativo · {c.goal.title}</p>
+              <p className="mt-4 text-xs text-muted-foreground">{c.address ? "Listo para micro-regalos" : "Billetera pendiente"}</p>
             </Link>
           );
         })}
