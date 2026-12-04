@@ -23,7 +23,7 @@ export async function escrowOutcome(hash: string, donor: string) {
   if (result.status === "FAILED") return { status: "failed" as const };
   if (!("v1" in result.envelopeXdr)) throw new Error("Formato inesperado.");
   const tx = result.envelopeXdr.v1.tx;
-  if (tx.operations.length !== 1 || !("ed25519" in tx.sourceAccount) || sdk.StrKey.encodeEd25519PublicKey(tx.sourceAccount.ed25519) !== donor) throw new Error("Firmante inesperado.");
+  if (tx.operations.length !== 1 || !("ed25519" in tx.sourceAccount) || sdk.StrKey.encodeEd25519PublicKey(tx.sourceAccount.ed25519.value) !== donor) throw new Error("Firmante inesperado.");
   const body = tx.operations[0]?.body;
   if (!body || !("invokeHostFunctionOp" in body) || !("invokeContract" in body.invokeHostFunctionOp.hostFunction)) throw new Error("Operación inesperada.");
   const invocation = body.invokeHostFunctionOp.hostFunction.invokeContract;
