@@ -17,6 +17,9 @@ Deployment transactions independently returned SUCCESS and the respective contra
 
 User-reported upload transactions (not independently checked): escrow `db6f53a29ab807cfa50b31819b1081868371434a748c1404ee0e448de76446ba`, NFT `3f03cd8472b673c8ab9854f4c915b9b1a4e24f6f0343a5bb3f50f8d24a55fd03`. User reports SDK 28, CLI 30.0.1 and native tests 17/17 + 10/10. A reproducible WASM comparison against this repository's Rust source has not been performed; deployed hash matching is not proof of source equivalence.
 
+### Creator record
+2026-12-04: the owner confirmed `GDPOP72P4YKSS5MRVO5QRU2EN5DBVWKO572WJZ4BX4DZVHS6CE55BPEX` as MayDarrell's donation address. It is a valid ed25519 public key and exists on Testnet (Horizon `loadAccount` succeeded). Direct micro-gift payments to that address are enabled in the app; no payment was signed or submitted by this review.
+
 ### NFT #0 — ownership correction
 Transaction `82c73e449d7e074d163faec2cc0698ec64ac2c14748576fd461c3bb8f008a64d` independently returned SUCCESS, donate arguments and return ID 0. `get(0)` matched:
 - **Owner/donor:** `GCRUI2SMED5CD56BYPS23UTOGN6A5HU2J743LDJ2BCNI7K6GDSODPDCB`

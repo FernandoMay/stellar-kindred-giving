@@ -11,4 +11,5 @@
 - [x] Deliver isolated Soroban escrow source, 17 passing native tests, threat model and Testnet deployment instructions; WASM requires user's Stellar CLI.
 - [x] Correct demo and escrow claims; verify pages and navigation.
 - [x] Document acceptance evidence and remaining deployment/configuration blockers.
-- [ ] Activate real creator/campaign/sponsor records and gated content: blocked on actual public wallet addresses, content and campaign rules.
+- [x] Activate MayDarrell creator record with owner-confirmed Testnet address; donations enabled.
+- [ ] Activate sponsor/hackathon/campaign records and gated content: blocked on real sponsor, hackathon and campaign data.

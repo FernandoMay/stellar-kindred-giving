@@ -1,4 +1,4 @@
-// Real creator records only. Payments stay disabled until the owner confirms the wallet address.
+// Real creator records only. Addresses are set only after the owner confirms them.
 export type Creator = {
   demo: boolean;
   id: string;
@@ -26,7 +26,7 @@ export const creators: Creator[] = [
     handle: "@maydarrell",
     category: "Desarrollo Web3 · Mobile",
     bio: "Fernando May Fuentes, ingeniero en Telemática (IPN UPIITA) y desarrollador mobile y full-stack en Ciudad de México. Construye en Web3 con Stellar, Solidity y Rust; parte de Code Garden Collective.",
-    address: null,
+    address: "GDPOP72P4YKSS5MRVO5QRU2EN5DBVWKO572WJZ4BX4DZVHS6CE55BPEX",
     emoji: "🧑‍💻",
     socials: [
       { label: "X @fmayf130", url: "https://x.com/fmayf130" },
