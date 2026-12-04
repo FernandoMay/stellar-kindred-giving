@@ -28,6 +28,7 @@ export type Database = {
           network: string
           source: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           amount_exact: string
